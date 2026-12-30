@@ -96,7 +96,7 @@ if st.button("Predict House Price", type="primary"):
 
     result = model.predict(new_house)[0]
 
-    st.success(f"Predicted House Value: ${result:,.2f}")
-    st.info(f"Approximate price: ${result * 100000:,.2f}")
+st.success(f"Predicted House Price: ${result:,.2f}")
+st.info("Price is displayed in US Dollars.")
     
 st.caption("Developed using Python, Pandas and Scikit-learn.")
